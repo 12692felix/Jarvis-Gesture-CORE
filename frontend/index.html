@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARVIS GESTURE CORE</title>
+    <link rel="stylesheet" href="/styles/tokens.css">
+    <link rel="stylesheet" href="/styles/layout.css">
+</head>
+<body class="theme-fusion">
+    <div class="app-grid">
+        <!-- TOP BAR -->
+        <header class="panel top-bar">
+            <div class="brand">
+                <div class="arc-reactor"></div>
+                <h1>J.A.R.V.I.S</h1>
+            </div>
+            <div class="status-pills">
+                <span class="pill" id="status-camera">CAM: OFFLINE</span>
+                <span class="pill" id="status-arm">DISARMED</span>
+                <span class="pill">FPS: 0</span>
+                <span class="pill">LAT: --ms</span>
+            </div>
+            <div class="quick-toggles">
+                <button id="theme-toggle" class="btn-icon">THEME</button>
+            </div>
+        </header>
+
+        <!-- LEFT DOCK -->
+        <aside class="panel left-dock">
+            <h2>SYSTEM METRICS</h2>
+            <div class="gauge-placeholder">VOLUME</div>
+            <div class="gauge-placeholder">BRIGHTNESS</div>
+            <div class="gauge-placeholder">CONFIDENCE</div>
+        </aside>
+
+        <!-- CENTER STAGE (HERO) -->
+        <main class="panel center-stage">
+            <canvas id="hand-canvas"></canvas>
+            <div class="hero-overlay" id="hero-overlay">
+                <h2>CAMERA FEED / SKELETON</h2>
+                <p>Awaiting vision pipeline initialization...</p>
+            </div>
+        </main>
+
+        <!-- RIGHT DOCK -->
+        <aside class="panel right-dock">
+            <div class="active-function">
+                <span class="label">ACTIVE FUNCTION</span>
+                <span class="value">None</span>
+            </div>
+            <h2>FUNCTION TABLE</h2>
+            <div class="table-container">
+                <div class="table-header">
+                    <span>Gesture</span>
+                    <span>State</span>
+                    <span>Conf</span>
+                    <span>Count</span>
+                </div>
+                <div id="function-table-body" class="table-body">
+                    <!-- Rows injected by JS -->
+                </div>
+            </div>
+        </aside>
+
+        <!-- BOTTOM DOCK -->
+        <footer class="panel bottom-dock">
+            <div class="log-stream">
+                <h2>GESTURE LOG</h2>
+                <div class="log-item">[00:00:00] System initialized.</div>
+            </div>
+            <div class="health-strip">
+                <span>CPU: --%</span>
+                <span>RAM: --%</span>
+            </div>
+        </footer>
+    </div>
+    <script type="module" src="/js/main.js"></script>
+</body>
+</html>

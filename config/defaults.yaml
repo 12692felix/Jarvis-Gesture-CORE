@@ -1,0 +1,17 @@
+system:
+  port: 8765
+  host: "127.0.0.1"
+  theme: "fusion"
+
+camera:
+  index: 0
+  width: 640
+  height: 480
+  fps: 30
+  low_light_assist: false
+
+engine:
+  inference_fps: 30
+  broadcast_fps: 30
+  preview_fps: 15
+  smoothing_factor: 0.5
